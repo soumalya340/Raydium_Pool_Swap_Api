@@ -19,6 +19,7 @@
   },
   "scripts": {
     "user": "node user.js",
+    "admin": "node admin.js",
     "test-swap": "node test_swap.js"
   }
 }
